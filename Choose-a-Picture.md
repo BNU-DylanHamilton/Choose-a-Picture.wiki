@@ -1,6 +1,7 @@
 # Task 3.14 ~ Choose a Picture
 
 ## Program Implementation
+![image](https://user-images.githubusercontent.com/60743070/80772413-99119e00-8b4e-11ea-9b7a-769839776f0d.png)
 
 
 ## Software Testing
